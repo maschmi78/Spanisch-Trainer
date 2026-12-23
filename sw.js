@@ -1,4 +1,4 @@
-const CACHE_NAME = "spanisch-trainer-v1";
+const CACHE_NAME = "spanisch-trainer-v2";
 const APP_SHELL = [
   "./",
   "./index.html",
